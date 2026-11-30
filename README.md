@@ -1,5 +1,8 @@
 # Backstop
 
+
+**Try it: [4cd4.github.io](https://4cd4.github.io)**, the customer site with live calculators for win value, season cover and NIL cover.
+
 **Parametric cover for the businesses around a sports team. Priced from their own sales data, paid when the team's season goes wrong.**
 
 A grill across from the ballpark, a car dealer paying a quarterback's NIL deal, a minor-league club selling next year's season tickets: all of them lose money when the team loses, and none of them can do much about it. Backstop measures that exposure from the buyer's own numbers, pays on objective outcomes (wins, playoff berths, games missed), and hedges season-level risk on Kalshi.
