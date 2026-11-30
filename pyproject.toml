@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "backstop"
+version = "0.2.0"
+description = "Parametric cover for the businesses around a sports team, priced from their own sales data and hedged on Kalshi."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Caleb Davis" }]
+dependencies = ["pandas>=2.0", "numpy>=1.24"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+backstop = "backstop.cli:main"
+
+[tool.setuptools]
+packages = ["backstop"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
